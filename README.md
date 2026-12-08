@@ -69,9 +69,11 @@ The template's source is in the Inth SDK repository, at
 
 ## Release a new version
 
-1. Copy `template.tpl` from the SDK repository into this repository. Keep
-   this repository's `___INFO___` section (name, brand, logo and
-   description) and `___NOTES___` section. Commit the file.
+1. Apply the changes from the SDK repository's `template.tpl` to this
+   repository's `template.tpl`. Do not copy the SDK file over this one: this
+   copy has its own `___INFO___` section (name, brand, logo and description)
+   and `___NOTES___` section, and it requires a Project URL for every
+   jsDelivr bundle. Commit the file.
 2. Add that commit's SHA to the top of `versions` in `metadata.yaml`, with
    short `changeNotes`. Do not edit earlier entries.
 3. Commit `metadata.yaml`, and merge with a merge commit. A squash or rebase
