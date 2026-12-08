@@ -5,8 +5,10 @@ The Google Tag Manager Community Template Gallery template for
 
 The tag loads the Inth consent banner and sends the visitor's choices to
 Google Consent Mode v2. Inth is registered with IAB Europe as a Transparency
-and Consent Framework (TCF) CMP, with CMP ID 490. Load `inth.iab.js` to use
-the IAB TCF banner.
+and Consent Framework (TCF) CMP, with CMP ID 490. To use the IAB TCF banner,
+give your Inth project an IAB TCF policy and vendor list (see
+[IAB TCF setup](https://inth.com/docs/consent/concepts/iab-tcf#setup-overview)),
+then load `inth.iab.js`.
 
 Full guide: [Google Tag Manager in the Inth docs](https://inth.com/docs/sdk/integrations/google-tag-manager#use-the-gtm-template-instead).
 
@@ -28,14 +30,15 @@ not use both on the same page.
    `https://your-project.inth.app/inth.js`. To load the SDK from jsDelivr
    instead, use an exact version, such as
    `https://cdn.jsdelivr.net/npm/@inth/sdk@1.0.1/lib/browser/dist/inth.js`,
-   and set **Project URL** to your Inth project URL. Tags such as `latest`
-   and version ranges are not accepted.
-4. Under **Consent categories**, tick each purpose that your container's tags
+   and set **Project URL** to your Inth project URL. Every jsDelivr URL needs
+   a **Project URL**. Tags such as `latest` and version ranges are not
+   accepted.
+4. Under **Consent categories**, select each purpose that your container's tags
    serve.
 5. Under **Default consent state**, set what Google's tags can do before the
    visitor makes a choice. If you add rows for specific regions, also add a
    row with **Region** blank for all other regions.
-6. If your page already loads the Inth script tag, untick
+6. If your page already loads the Inth script tag, clear
    **Load Inth from this tag**. The tag then only sends consent to Google's
    tags.
 
@@ -63,12 +66,12 @@ open the **Tests** tab, and click **Run Tests**.
 
 The template's source is in the Inth SDK repository, at
 [`packages/sdk/browser/gtm-template`](https://github.com/inthhq/inth/tree/main/packages/sdk/browser/gtm-template).
-Its test suite also runs the template against the real Inth SDK.
 
 ## Release a new version
 
-1. Copy `template.tpl` from the SDK repository into this repository, and
-   commit it.
+1. Copy `template.tpl` from the SDK repository into this repository. Keep
+   this repository's `___INFO___` section (name, brand, logo and
+   description) and `___NOTES___` section. Commit the file.
 2. Add that commit's SHA to the top of `versions` in `metadata.yaml`, with
    short `changeNotes`. Do not edit earlier entries.
 3. Commit `metadata.yaml`, and merge with a merge commit. A squash or rebase
