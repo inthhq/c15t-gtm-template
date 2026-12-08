@@ -13,7 +13,7 @@ ___INFO___
   "id": "cvt_temp_public_id",
   "version": 1,
   "securityGroups": [],
-  "displayName": "Inth Consent Management (CMP)",
+  "displayName": "Inth CMP",
   "categories": [
     "TAG_MANAGEMENT",
     "UTILITY"
@@ -284,7 +284,7 @@ ___TEMPLATE_PARAMETERS___
 
 ___SANDBOXED_JS_FOR_WEB_TEMPLATE___
 
-// Inth Consent Management for Google Tag Manager.
+// Inth CMP for Google Tag Manager.
 //
 // Sets the Google Consent Mode v2 default, loads the @inth/sdk script tag
 // build, and turns each Inth permission change into a consent update. It talks

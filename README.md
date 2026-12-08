@@ -1,4 +1,4 @@
-# Inth Consent Management (CMP) for Google Tag Manager
+# Inth CMP for Google Tag Manager
 
 The Google Tag Manager Community Template Gallery template for
 [Inth](https://inth.com), the consent management platform (CMP).
@@ -19,7 +19,7 @@ not use both on the same page.
 ## Set up the tag
 
 1. In GTM, open **Templates**, search the Community Template Gallery for
-   **Inth Consent Management**, and add it. Until the gallery lists it,
+   **Inth CMP**, and add it. Until the gallery lists it,
    download [`template.tpl`](template.tpl) and import it under
    **Tag Templates > New > ⋮ > Import**.
 2. Create a tag from the template. Set its trigger to
