@@ -13,16 +13,17 @@ ___INFO___
   "id": "cvt_temp_public_id",
   "version": 1,
   "securityGroups": [],
-  "displayName": "c15t Consent Management",
+  "displayName": "Inth Consent Management (CMP)",
   "categories": [
     "TAG_MANAGEMENT",
     "UTILITY"
   ],
   "brand": {
-    "id": "github.com_c15t",
-    "displayName": "c15t"
+    "id": "github.com_inthhq",
+    "displayName": "Inth",
+    "thumbnail": "data:image/png;base64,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"
   },
-  "description": "Load the c15t consent banner and set Google Consent Mode v2 from the visitor's choice. Fire it on the Consent Initialization - All Pages trigger.",
+  "description": "Inth's consent management platform (CMP). Shows the Inth consent banner, sets Google Consent Mode v2 and supports IAB TCF (CMP ID 490). Fire on Consent Initialization - All Pages.",
   "containerContexts": [
     "WEB"
   ]
@@ -35,17 +36,17 @@ ___TEMPLATE_PARAMETERS___
   {
     "type": "CHECKBOX",
     "name": "loadScript",
-    "checkboxText": "Load c15t from this tag",
+    "checkboxText": "Load Inth from this tag",
     "simpleValueType": true,
     "defaultValue": true,
-    "help": "Untick this when your page already loads the c15t script tag. The tag then only sends consent to Google's tags."
+    "help": "Untick this when your page already loads the Inth script tag. The tag then only sends consent to Google's tags."
   },
   {
     "type": "TEXT",
     "name": "scriptUrl",
-    "displayName": "c15t script URL",
+    "displayName": "Inth script URL",
     "simpleValueType": true,
-    "valueHint": "https://your-project.inth.app/c15t.js",
+    "valueHint": "https://your-project.inth.app/inth.js",
     "valueValidators": [
       {
         "type": "NON_EMPTY"
@@ -53,9 +54,9 @@ ___TEMPLATE_PARAMETERS___
       {
         "type": "REGEX",
         "args": [
-          "^https://([a-z0-9-]+\\.inth\\.app/c15t(\\.headless|\\.iab)?|cdn\\.jsdelivr\\.net/npm/@c15t/browser@[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.-]+)?/dist/c15t(\\.offline|\\.headless|\\.iab)?)\\.js$"
+          "^https://([a-z0-9-]+\\.inth\\.app/inth(\\.headless|\\.iab)?|cdn\\.jsdelivr\\.net/npm/@inth/sdk@[0-9]+\\.[0-9]+\\.[0-9]+(-[0-9A-Za-z.-]+)?/lib/browser/dist/inth(\\.headless|\\.iab)?)\\.js$"
         ],
-        "errorMessage": "Use your Inth project URL with /c15t.js on the end, or a jsDelivr URL for an exact @c15t/browser version, such as 3.1.0, and c15t.js, c15t.offline.js, c15t.headless.js or c15t.iab.js."
+        "errorMessage": "Use your Inth project URL with /inth.js on the end, or a jsDelivr URL for an exact @inth/sdk version, such as 1.0.1, and inth.js, inth.headless.js or inth.iab.js."
       }
     ],
     "enablingConditions": [
@@ -65,12 +66,12 @@ ___TEMPLATE_PARAMETERS___
         "type": "EQUALS"
       }
     ],
-    "help": "Your Inth project URL with /c15t.js on the end, such as https://your-project.inth.app/c15t.js. You can also load an exact version from jsDelivr, such as https://cdn.jsdelivr.net/npm/@c15t/browser@3.1.0/dist/c15t.js. Tags such as latest and ranges such as 3.1 are not accepted, because jsDelivr would serve new releases without a container change. A self-hosted backend is not supported here; add its script tag to your page instead."
+    "help": "Your Inth project URL with /inth.js on the end, such as https://your-project.inth.app/inth.js. You can also load an exact version from jsDelivr, such as https://cdn.jsdelivr.net/npm/@inth/sdk@1.0.1/lib/browser/dist/inth.js. Tags such as latest and ranges such as 1.0 are not accepted, because jsDelivr would serve new releases without a container change."
   },
   {
     "type": "TEXT",
-    "name": "backendUrl",
-    "displayName": "Backend URL",
+    "name": "projectUrl",
+    "displayName": "Project URL",
     "simpleValueType": true,
     "valueHint": "https://your-project.inth.app",
     "enablingConditions": [
@@ -80,7 +81,7 @@ ___TEMPLATE_PARAMETERS___
         "type": "EQUALS"
       }
     ],
-    "help": "Required for jsDelivr's c15t.js. Leave it blank for c15t.offline.js, which uses no backend. Inth serves its /c15t.js with the backend URL already set. jsDelivr's c15t.headless.js and c15t.iab.js run offline without one."
+    "help": "Required for jsDelivr's inth.js. Inth serves its /inth.js with the project URL already set."
   },
   {
     "type": "GROUP",
@@ -94,7 +95,7 @@ ___TEMPLATE_PARAMETERS___
         "type": "EQUALS"
       }
     ],
-    "help": "What c15t asks the visitor about, besides strictly necessary. Tick each purpose your container's tags serve. Untick all to keep the categories your c15t setup already sets.",
+    "help": "What Inth asks the visitor about, besides strictly necessary. Tick each purpose your container's tags serve. Untick all to keep the categories your Inth setup already sets.",
     "subParams": [
       {
         "type": "CHECKBOX",
@@ -247,7 +248,7 @@ ___TEMPLATE_PARAMETERS___
           }
         ],
         "newRowButtonText": "Add a region",
-        "help": "What Google's tags may do before c15t reports the visitor's permissions. With no rows, every type is denied except security storage, which follows c15t's necessary category. If you add region rows, add one with Region blank for everyone else."
+        "help": "What Google's tags may do before Inth reports the visitor's permissions. With no rows, every type is denied except security storage, which follows Inth's necessary category. If you add region rows, add one with Region blank for everyone else."
       },
       {
         "type": "TEXT",
@@ -260,7 +261,7 @@ ___TEMPLATE_PARAMETERS___
             "type": "NON_NEGATIVE_NUMBER"
           }
         ],
-        "help": "How long Google's tags wait for c15t before they use the defaults above."
+        "help": "How long Google's tags wait for Inth before they use the defaults above."
       },
       {
         "type": "CHECKBOX",
@@ -283,12 +284,12 @@ ___TEMPLATE_PARAMETERS___
 
 ___SANDBOXED_JS_FOR_WEB_TEMPLATE___
 
-// c15t Consent Management for Google Tag Manager.
+// Inth Consent Management for Google Tag Manager.
 //
-// Sets the Google Consent Mode v2 default, loads the @c15t/browser script tag
-// build, and turns each c15t permission change into a consent update. It talks
-// to c15t only through the documented `window.c15t` queue, so it works whether
-// this tag or the page loads c15t, and in either order.
+// Sets the Google Consent Mode v2 default, loads the @inth/sdk script tag
+// build, and turns each Inth permission change into a consent update. It talks
+// to Inth only through the documented `window.inth` queue, so it works whether
+// this tag or the page loads Inth, and in either order.
 //
 // Uses setDefaultConsentState and updateConsentState, never
 // gtag('consent', ...), so updates stay in order with the container's events.
@@ -313,39 +314,33 @@ const CONSENT_TYPES = [
   'security_storage'
 ];
 
-// c15t category -> Google consent types. Matches the default mapping of the
-// googleTagManager() helper in @c15t/integrations.
+// Inth category -> Google consent types. Matches the default mapping of the
+// googleTagManager() helper in @inth/integrations.
 const CONSENT_MAPPING = {
   necessary: ['security_storage'],
   functionality: ['functionality_storage'],
-  measurement: ['analytics_storage'],
+  analytics: ['analytics_storage'],
   marketing: ['ad_storage', 'ad_user_data', 'ad_personalization'],
   experience: ['personalization_storage']
 };
 
-// c15t category -> the checkbox that asks about it.
+// Inth category -> the checkbox that asks about it.
 const CATEGORY_FIELDS = {
   functionality: 'categoryFunctionality',
-  measurement: 'categoryMeasurement',
+  analytics: 'categoryMeasurement',
   marketing: 'categoryMarketing',
   experience: 'categoryExperience'
 };
 
 const INTH_HOST_SUFFIX = '.inth.app';
-const JSDELIVR_PREFIX = 'cdn.jsdelivr.net/npm/@c15t/browser@';
+const JSDELIVR_PREFIX = 'cdn.jsdelivr.net/npm/@inth/sdk@';
 const DIGITS = '0123456789';
 const PRERELEASE_CHARS =
   DIGITS + 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ.-';
-// Bundles that install c15t. Add-ons such as c15t.gpp.js wait for one of
-// these, so loading one alone would show nothing and never send an update.
-// Inth serves no offline bundle.
-const INTH_FILES = ['c15t.js', 'c15t.headless.js', 'c15t.iab.js'];
-const JSDELIVR_FILES = [
-  'c15t.js',
-  'c15t.offline.js',
-  'c15t.headless.js',
-  'c15t.iab.js'
-];
+// Bundles that install Inth, from an Inth project or from @inth/sdk on
+// jsDelivr. Add-ons such as inth.gpp.js wait for one of these, so loading
+// one alone would show nothing and never send an update.
+const INTH_FILES = ['inth.js', 'inth.headless.js', 'inth.iab.js'];
 
 const isType = (key) => CONSENT_TYPES.indexOf(key) !== -1;
 const isValue = (value) => value === 'granted' || value === 'denied';
@@ -380,7 +375,7 @@ const isExactVersion = (version) => {
 };
 
 // Matches the script URL field's validator: an Inth project's bundle, or
-// one from an exact @c15t/browser version on jsDelivr.
+// one from an exact @inth/sdk version on jsDelivr.
 const isAllowedScriptUrl = (url) => {
   if (typeof url !== 'string' || url.indexOf('https://') !== 0) return false;
   if (url.indexOf('?') !== -1 || url.indexOf('#') !== -1) return false;
@@ -393,9 +388,9 @@ const isAllowedScriptUrl = (url) => {
     const version = dir.substring(JSDELIVR_PREFIX.length);
     const dist = version.indexOf('/');
     return (
-      JSDELIVR_FILES.indexOf(file) !== -1 &&
+      INTH_FILES.indexOf(file) !== -1 &&
       dist > 0 &&
-      version.substring(dist) === '/dist' &&
+      version.substring(dist) === '/lib/browser/dist' &&
       isExactVersion(version.substring(0, dist))
     );
   }
@@ -407,15 +402,12 @@ const isAllowedScriptUrl = (url) => {
   );
 };
 
-// c15t.js from jsDelivr runs in hosted mode and stops without a backend URL.
-// c15t.offline.js stops when it gets one. Inth bundles carry their own.
-const backendUrlProblem = (url, backend) => {
+// inth.js from jsDelivr runs in hosted mode and stops without a backend URL.
+// Inth bundles carry their own.
+const projectUrlProblem = (url, backend) => {
   if (url.indexOf('https://' + JSDELIVR_PREFIX) !== 0) return '';
-  if (endsWith(url, '/c15t.js') && backend === '') {
-    return 'jsDelivr\'s c15t.js needs a "Backend URL".';
-  }
-  if (endsWith(url, '/c15t.offline.js') && backend !== '') {
-    return 'c15t.offline.js uses no backend. Clear "Backend URL".';
+  if (endsWith(url, '/inth.js') && backend === '') {
+    return 'jsDelivr\'s inth.js needs a "Project URL".';
   }
   return '';
 };
@@ -499,15 +491,15 @@ if (defaultRows.length === 0) {
   }
 }
 
-// 2. Updates from c15t.
+// 2. Updates from Inth.
 
-// Before `ready`, c15t has not resolved the visitor's policy yet, so its
+// Before `ready`, Inth has not resolved the visitor's policy yet, so its
 // permissions are only the strict fallback. Sending them would end the wait
 // above early.
 const applySnapshot = (snapshot) => {
   const permissions = snapshot && snapshot.effectivePermissions;
   if (!permissions || typeof permissions !== 'object') {
-    log('c15t: a consent event had no permissions; consent was not updated.');
+    log('inth: a consent event had no permissions; consent was not updated.');
     return;
   }
   updateConsentState(toGoogleConsent(permissions));
@@ -517,62 +509,62 @@ const applySnapshot = (snapshot) => {
 };
 
 const onReady = (snapshot) => {
-  templateStorage.setItem('c15tReady', true);
+  templateStorage.setItem('inthReady', true);
   applySnapshot(snapshot);
 };
 
 const onConsent = (snapshot) => {
-  if (templateStorage.getItem('c15tReady') !== true) return;
+  if (templateStorage.getItem('inthReady') !== true) return;
   applySnapshot(snapshot);
 };
 
-// 3. Subscribe once per page and load c15t if asked to.
+// 3. Subscribe once per page and load Inth if asked to.
 
-// `window.c15t` is the queue array until the script runs, then the API,
+// `window.inth` is the queue array until the script runs, then the API,
 // whose push() takes the same calls.
-const c15t = createQueue('c15t');
-const loaded = typeof copyFromWindow('c15t.pkg') === 'string';
+const inth = createQueue('inth');
+const loaded = typeof copyFromWindow('inth.pkg') === 'string';
 // Another firing may already be loading the script.
 const inject =
   data.loadScript === true &&
   !loaded &&
-  templateStorage.getItem('c15tLoading') !== true;
+  templateStorage.getItem('inthLoading') !== true;
 const scriptUrl =
   typeof data.scriptUrl === 'string' ? data.scriptUrl.trim() : '';
-const backendUrl =
-  typeof data.backendUrl === 'string' ? data.backendUrl.trim() : '';
+const projectUrl =
+  typeof data.projectUrl === 'string' ? data.projectUrl.trim() : '';
 
 if (inject && !isAllowedScriptUrl(scriptUrl)) {
-  log('c15t: "c15t script URL" must be an Inth project /c15t.js URL or a ' +
-      'jsDelivr URL for an exact @c15t/browser version and c15t.js, ' +
-      'c15t.offline.js, c15t.headless.js or c15t.iab.js. Got: ' + scriptUrl);
+  log('inth: "Inth script URL" must be an Inth project /inth.js URL or a ' +
+      'jsDelivr URL for an exact @inth/sdk version and inth.js, ' +
+      'inth.headless.js or inth.iab.js. Got: ' + scriptUrl);
   data.gtmOnFailure();
-} else if (inject && backendUrlProblem(scriptUrl, backendUrl) !== '') {
-  log('c15t: ' + backendUrlProblem(scriptUrl, backendUrl));
+} else if (inject && projectUrlProblem(scriptUrl, projectUrl) !== '') {
+  log('inth: ' + projectUrlProblem(scriptUrl, projectUrl));
   data.gtmOnFailure();
 } else {
   if (inject) {
-    // A page that loads c15t only through this tag registers no scripts for
-    // c15t to infer its categories from, so it would ask about none.
+    // A page that loads Inth only through this tag registers no scripts for
+    // Inth to infer its categories from, so it would ask about none.
     const config = {};
     const categories = readCategories();
-    if (backendUrl !== '') config.backendURL = backendUrl;
+    if (projectUrl !== '') config.projectUrl = projectUrl;
     if (categories.length > 0) config.consentCategories = categories;
-    if (config.backendURL || config.consentCategories) c15t(['config', config]);
+    if (config.projectUrl || config.consentCategories) inth(['config', config]);
   }
   // The queue keeps these through a failed load, so a retry reuses them.
-  if (templateStorage.getItem('c15tSubscribed') !== true) {
-    templateStorage.setItem('c15tSubscribed', true);
-    c15t(['on', 'ready', onReady]);
-    c15t(['on', 'consent', onConsent]);
+  if (templateStorage.getItem('inthSubscribed') !== true) {
+    templateStorage.setItem('inthSubscribed', true);
+    inth(['on', 'ready', onReady]);
+    inth(['on', 'consent', onConsent]);
   }
 
   if (inject) {
-    templateStorage.setItem('c15tLoading', true);
+    templateStorage.setItem('inthLoading', true);
     injectScript(scriptUrl, data.gtmOnSuccess, () => {
       // Let a later firing try again.
-      templateStorage.setItem('c15tLoading', false);
-      log('c15t: could not load ' + scriptUrl);
+      templateStorage.setItem('inthLoading', false);
+      log('inth: could not load ' + scriptUrl);
       data.gtmOnFailure();
     });
   } else {
@@ -619,11 +611,11 @@ ___WEB_PERMISSIONS___
             "listItem": [
               {
                 "type": 1,
-                "string": "https://*.inth.app/c15t*"
+                "string": "https://*.inth.app/inth*"
               },
               {
                 "type": 1,
-                "string": "https://cdn.jsdelivr.net/npm/@c15t/browser@*"
+                "string": "https://cdn.jsdelivr.net/npm/@inth/sdk@*"
               }
             ]
           }
@@ -656,7 +648,7 @@ ___WEB_PERMISSIONS___
                   {"type": 1, "string": "execute"}
                 ],
                 "mapValue": [
-                  {"type": 1, "string": "c15t"},
+                  {"type": 1, "string": "inth"},
                   {"type": 8, "boolean": true},
                   {"type": 8, "boolean": true},
                   {"type": 8, "boolean": false}
@@ -671,7 +663,7 @@ ___WEB_PERMISSIONS___
                   {"type": 1, "string": "execute"}
                 ],
                 "mapValue": [
-                  {"type": 1, "string": "c15t.pkg"},
+                  {"type": 1, "string": "inth.pkg"},
                   {"type": 8, "boolean": true},
                   {"type": 8, "boolean": false},
                   {"type": 8, "boolean": false}
@@ -909,7 +901,7 @@ scenarios:
       effectivePermissions: {
         necessary: true,
         functionality: false,
-        measurement: true,
+        analytics: true,
         marketing: false,
         experience: true
       }
@@ -966,16 +958,16 @@ scenarios:
 
     runCode({
       loadScript: true,
-      scriptUrl: 'https://cdn.jsdelivr.net/npm/@c15t/browser@3.1.0/dist/c15t.js',
-      backendUrl: 'https://your-project.inth.app',
+      scriptUrl: 'https://cdn.jsdelivr.net/npm/@inth/sdk@3.1.0/lib/browser/dist/inth.js',
+      projectUrl: 'https://your-project.inth.app',
       waitForUpdate: '500'
     });
 
-    assertThat(calls[0]).isEqualTo(['config', { backendURL: 'https://your-project.inth.app' }]);
+    assertThat(calls[0]).isEqualTo(['config', { projectUrl: 'https://your-project.inth.app' }]);
     assertThat(calls[1][1]).isEqualTo('ready');
     assertThat(calls[2][1]).isEqualTo('consent');
     assertThat(injected).isEqualTo(
-      'https://cdn.jsdelivr.net/npm/@c15t/browser@3.1.0/dist/c15t.js');
+      'https://cdn.jsdelivr.net/npm/@inth/sdk@3.1.0/lib/browser/dist/inth.js');
     assertApi('gtmOnSuccess').wasCalled();
 - name: The tag queues the ticked categories with the backend URL
   code: |-
@@ -987,7 +979,7 @@ scenarios:
 
     runCode({
       loadScript: true,
-      scriptUrl: 'https://your-project.inth.app/c15t.js',
+      scriptUrl: 'https://your-project.inth.app/inth.js',
       categoryMeasurement: true,
       categoryMarketing: false,
       categoryExperience: true,
@@ -995,7 +987,7 @@ scenarios:
     });
 
     assertThat(calls[0]).isEqualTo(
-      ['config', { consentCategories: ['measurement', 'experience'] }]);
+      ['config', { consentCategories: ['analytics', 'experience'] }]);
     assertThat(calls[1][1]).isEqualTo('ready');
 - name: No ticked categories and no backend URL queue no config
   code: |-
@@ -1007,21 +999,21 @@ scenarios:
 
     runCode({
       loadScript: true,
-      scriptUrl: 'https://your-project.inth.app/c15t.js',
+      scriptUrl: 'https://your-project.inth.app/inth.js',
       waitForUpdate: '500'
     });
 
     assertThat(calls[0][0]).isEqualTo('on');
     assertThat(calls.length).isEqualTo(2);
-- name: c15t already on the page is not loaded again
+- name: inth already on the page is not loaded again
   code: |-
     mockObject('templateStorage', freshStorage());
     mock('createQueue', () => () => {});
-    mock('copyFromWindow', (key) => key === 'c15t.pkg' ? '@c15t/browser' : undefined);
+    mock('copyFromWindow', (key) => key === 'inth.pkg' ? '@inth/sdk' : undefined);
 
     runCode({
       loadScript: true,
-      scriptUrl: 'https://your-project.inth.app/c15t.js',
+      scriptUrl: 'https://your-project.inth.app/inth.js',
       waitForUpdate: '500'
     });
 
@@ -1035,7 +1027,7 @@ scenarios:
 
     runCode({
       loadScript: true,
-      scriptUrl: 'https://example.com/c15t.js',
+      scriptUrl: 'https://example.com/inth.js',
       waitForUpdate: '500'
     });
 
@@ -1050,27 +1042,12 @@ scenarios:
 
     runCode({
       loadScript: true,
-      scriptUrl: 'https://cdn.jsdelivr.net/npm/@c15t/browser@3.1.0/dist/c15t.js',
-      backendUrl: '',
+      scriptUrl: 'https://cdn.jsdelivr.net/npm/@inth/sdk@3.1.0/lib/browser/dist/inth.js',
+      projectUrl: '',
       waitForUpdate: '500'
     });
 
     assertThat(calls.length).isEqualTo(0);
-    assertApi('injectScript').wasNotCalled();
-    assertApi('gtmOnFailure').wasCalled();
-- name: The jsDelivr offline bundle with a backend URL fails the tag
-  code: |-
-    mockObject('templateStorage', freshStorage());
-    mock('createQueue', () => () => {});
-    mock('copyFromWindow', () => undefined);
-
-    runCode({
-      loadScript: true,
-      scriptUrl: 'https://cdn.jsdelivr.net/npm/@c15t/browser@3.1.0/dist/c15t.offline.js',
-      backendUrl: 'https://your-project.inth.app',
-      waitForUpdate: '500'
-    });
-
     assertApi('injectScript').wasNotCalled();
     assertApi('gtmOnFailure').wasCalled();
 - name: A second firing on the same page does not subscribe again
@@ -1097,7 +1074,7 @@ scenarios:
     });
     const mockData = {
       loadScript: true,
-      scriptUrl: 'https://your-project.inth.app/c15t.js',
+      scriptUrl: 'https://your-project.inth.app/inth.js',
       waitForUpdate: '500'
     };
 
@@ -1123,4 +1100,4 @@ setup: |-
 
 ___NOTES___
 
-Source: https://github.com/c15t/c15t/tree/canary/packages/browser/gtm-template
+Source: https://github.com/inthhq/inth/tree/main/packages/sdk/browser/gtm-template
