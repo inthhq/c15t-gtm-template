@@ -50,8 +50,10 @@ not a Google tag a consent check and a `consent-update` Custom Event trigger.
 | Your Inth project (`https://<project>.inth.app/`) | `inth.js`, `inth.headless.js`, `inth.iab.js` |
 | jsDelivr (`https://cdn.jsdelivr.net/npm/@inth/sdk@<version>/lib/browser/dist/`) | `inth.js`, `inth.headless.js`, `inth.iab.js` |
 
-The template refuses all other URLs, and its permissions allow only these
-hosts.
+The template code refuses all other URLs: other files, other paths, and
+jsDelivr tags or version ranges. Its `inject_script` permission is broader. It
+allows any URL that starts with `https://*.inth.app/inth` or
+`https://cdn.jsdelivr.net/npm/@inth/sdk@`.
 
 ## Test
 
