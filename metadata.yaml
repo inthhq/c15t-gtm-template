@@ -1,5 +1,7 @@
-homepage: "https://c15t.com"
-documentation: "https://c15t.com/docs/integrations/google-tag-manager"
+homepage: "https://inth.com"
+documentation: "https://inth.com/docs/sdk/integrations/google-tag-manager"
 versions:
+  - sha: d6945d80c645b3ee246bccb9a5a37293058a7a09
+    changeNotes: Rebrand to Inth. Loads the Inth SDK (inth.js), renames Backend URL to Project URL and requires it for jsDelivr URLs.
   - sha: d6c81bd410416cb8454fe2c0d923d196ffdcd162
     changeNotes: Initial release.
